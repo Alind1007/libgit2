@@ -942,7 +942,8 @@ typedef enum {
  * (merge, cherry-pick, etc) is in progress.
  *
  * @param repo Repository pointer
- * @return The state of the repository
+ * @return A `git_repository_state_t` value as an integer, or a negative
+ *         error code.
  */
 GIT_EXTERN(int) git_repository_state(git_repository *repo);
 
